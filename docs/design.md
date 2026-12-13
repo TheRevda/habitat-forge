@@ -30,6 +30,6 @@ FROM placements GROUP BY build_id;
 
 The native checks cover a flat field, peak smoothing, repeatability, conservation, nonnegative output, and invalid height/spacing inputs. Integration tests exercise the actual executable and decode the actual exported PNG rather than comparing a function to itself. They also inspect OBJ counts and scale, placement spacing, database rows, and corrupted artifacts.
 
-The checked-in screenshot is an actual browser capture of the marsh example. WebGL2 rendering and the two display toggles were checked manually. Automated tests do not cover GPU rendering, and the viewer currently has no keyboard orbit controls. Mobile layout is supported by CSS but has not been validated on a physical phone.
+The checked-in screenshot is an actual browser capture of the marsh example. WebGL2 rendering, the display toggles, and height/water sliders were checked manually over localhost HTTP. Direct file-URL opening could not be tested because the browser automation policy blocks that protocol. The page uses only local scripts and no fetch calls, but double-click launch remains unverified. Automated tests do not cover GPU rendering, and the viewer currently has no keyboard orbit controls. Mobile layout is supported by CSS but has not been validated on a physical phone.
 
 Next useful additions would be an in-engine import fixture, painted habitat masks, spatial indexing for much larger placement sets, and an interactive build configuration panel. At this size, a simple distance scan is easier to inspect than an acceleration structure.
