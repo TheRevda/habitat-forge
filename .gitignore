@@ -1,0 +1,6 @@
+Build/
+Releases/
+out/
+__pycache__/
+*.sqlite*
+*.obj.tmp

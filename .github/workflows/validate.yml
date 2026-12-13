@@ -1,0 +1,28 @@
+name: Validate terrain pipeline
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - run: cmake -S . -B Build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build Build --config Release
+      - run: ctest --test-dir Build -C Release --output-on-failure
+      - name: Python integration and sample integrity
+        shell: python
+        run: |
+          import os, subprocess, sys
+          from pathlib import Path
+          binary = Path('Build/Release/habitat_erosion.exe' if os.name == 'nt' else 'Build/habitat_erosion').resolve()
+          os.environ['HABITAT_NATIVE'] = str(binary)
+          subprocess.run([sys.executable, '-W', 'error::ResourceWarning', '-m', 'unittest', '-v', 'tests_pipeline'], check=True)
+          for preset in ('marsh', 'highland'):
+              subprocess.run([sys.executable, '-m', 'habitat', 'audit', 'examples/' + preset], check=True)

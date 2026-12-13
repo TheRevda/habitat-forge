@@ -1,0 +1,63 @@
+{
+  "build_id": "57fac1cd-3778-4737-be1d-4b1fda36501d",
+  "seed": 2026,
+  "preset": "marsh",
+  "config": {
+    "grid": 127,
+    "spacing_m": 2.0,
+    "water_m": 16,
+    "rounds": 90,
+    "repose": 0.18,
+    "z_scale": 32
+  },
+  "native_sha256": "4c0fd5eb896ec06a1fa076354f79fea3ab1ec7000098f21b835056d628c48985",
+  "metrics": {
+    "min_m": 3.3605685234069824,
+    "max_m": 32.053157806396484,
+    "mean_slope": 0.19289035538762672,
+    "water_fraction": 0.36158472316944634,
+    "placements": 110
+  },
+  "artifacts": {
+    "app.js": {
+      "sha256": "34caac38c537648997461abed25cc222efb980a6ef6b5e811337dfc6a424941f",
+      "bytes": 9556
+    },
+    "erosion.json": {
+      "sha256": "4d696f603d3bdcc351b3ffc4a688b1f6a52d301a450beaa197d7044554c2f72c",
+      "bytes": 88
+    },
+    "height.f32": {
+      "sha256": "498bfb774685c7903b055e3b4d9ed702b219a225a7b75337a1feaf6509f93a6c",
+      "bytes": 64516
+    },
+    "index.html": {
+      "sha256": "86769ef25b962f6896b07ce978435626e9b0521ea33a3e44350882eca6a8439d",
+      "bytes": 2791
+    },
+    "input.f32": {
+      "sha256": "2456d5a7ccfae5cf2487bf6c1be3fc64af1cfb9a3c81cc0ad149b1b4a5523cdf",
+      "bytes": 64516
+    },
+    "landscape-import.json": {
+      "sha256": "c5950bf19cb04a8f02e7b29f45856a2bb6ddc74181dac22268e522c8b985bf67",
+      "bytes": 290
+    },
+    "landscape.png": {
+      "sha256": "8db80f69df1b616a04cb55a8ae85ec960523e6c796e7f05542ef05f3cb8e8638",
+      "bytes": 28801
+    },
+    "placements.json": {
+      "sha256": "50ea05b358335fe1bbf8dc841679f7046742888ca9ef1ee9810f05db0d3fe99a",
+      "bytes": 11870
+    },
+    "scene.js": {
+      "sha256": "cdfa7b152a05eef55929d9539fdd1effc5e5646f4f3303faf5b51a08983dbc17",
+      "bytes": 149691
+    },
+    "terrain.obj": {
+      "sha256": "395286777be996affb1995e8e5a273ca976509ce9410a5d2ccc534e8715bc6d8",
+      "bytes": 1056200
+    }
+  }
+}

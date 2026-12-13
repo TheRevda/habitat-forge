@@ -1,0 +1,11 @@
+{
+  "grid": 127,
+  "components_per_axis": 1,
+  "sections_per_component": 4,
+  "quads_per_section": 63,
+  "xy_scale_cm": 200.0,
+  "z_scale": 32,
+  "height_zero_code": 32768,
+  "row_zero": "negative Y; north at positive Y",
+  "encoding": "16-bit grayscale PNG; no vertical flip"
+}

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(HabitatForge LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(habitat_erosion native/main.cpp)
+add_executable(erosion_tests native/tests.cpp)
+enable_testing()
+add_test(NAME erosion_contract COMMAND erosion_tests)
