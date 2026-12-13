@@ -1,0 +1,4 @@
+# Example manifests hash exact bytes, including text export line endings.
+examples/** -text
+*.png binary
+*.f32 binary
